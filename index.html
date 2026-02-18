@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aria Vale // Creative Portfolio</title>
+    <meta
+      name="description"
+      content="A visually immersive portfolio web experience with animated particle art, motion, and interactive section reveals."
+    />
+    <link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="ambient-bg" aria-hidden="true"></div>
+    <canvas id="stars" aria-hidden="true"></canvas>
+
+    <header class="site-shell">
+      <nav class="top-nav">
+        <a href="#" class="brand">A<span>R</span>IA</a>
+        <button class="menu" id="menuBtn" aria-label="Open navigation">☰</button>
+        <div class="menu-links" id="menuLinks">
+          <a href="#about">About</a>
+          <a href="#work">Work</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <section class="hero reveal">
+        <p class="eyebrow">Interactive Developer + Visual Storyteller</p>
+        <h1>
+          I build<br />
+          <span>cinematic web experiences</span>
+        </h1>
+        <p class="hero-copy">
+          Front-end focused, motion-first portfolio crafted with performance-aware
+          canvas art, expressive animations, and accessible interactions.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#work">Explore Work</a>
+          <a class="btn btn-ghost" href="#contact">Start a Project</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section id="about" class="panel reveal">
+        <div class="section-head">
+          <p class="kicker">Who I am</p>
+          <h2>Design as interface, code as choreography.</h2>
+        </div>
+        <div class="about-grid">
+          <article>
+            <h3>Focused on impact</h3>
+            <p>
+              I transform ideas into memorable digital moments: sleek launches,
+              immersive landing pages, and experimental UI systems that blend art
+              and engineering.
+            </p>
+          </article>
+          <article>
+            <h3>Built to perform</h3>
+            <p>
+              Every scene is tuned for responsiveness and accessibility: motion
+              can be reduced for comfort, layout adapts to every screen, and all
+              content remains discoverable without JS.
+            </p>
+          </article>
+          <article>
+            <h3>Collaborative mindset</h3>
+            <p>
+              I work best where design, product, and engineering align. Clear
+              communication + iterative feedback loops produce outcomes users
+              actually remember.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="work" class="panel reveal">
+        <div class="section-head">
+          <p class="kicker">Selected work</p>
+          <h2>Projects with motion as a storytelling layer.</h2>
+        </div>
+        <div class="projects">
+          <article class="card">
+            <p class="tag">Front-end + Animation</p>
+            <h3>Neon Atlas</h3>
+            <p>
+              A spatial analytics dashboard with GPU-accelerated layers, custom
+              easing curves, and data-driven motion transitions.
+            </p>
+            <a href="#" aria-label="View Neon Atlas project">View case study →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Creative WebGL</p>
+            <h3>Pulse of Light</h3>
+            <p>
+              Sound-reactive visual landing page combining shader-like particle
+              effects and scroll-synced composition for music campaigns.
+            </p>
+            <a href="#" aria-label="View Pulse of Light project">View case study →</a>
+          </article>
+          <article class="card">
+            <p class="tag">Interaction Design</p>
+            <h3>City Bloom</h3>
+            <p>
+              Museum kiosk interface that maps gestures to visual bloom effects,
+              making complex maps feel effortless and beautiful.
+            </p>
+            <a href="#" aria-label="View City Bloom project">View case study →</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="panel reveal">
+        <div class="section-head">
+          <p class="kicker">Capabilities</p>
+          <h2>Tools and crafts I wield fluently.</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-item" data-level="95">
+            <div class="skill-row">
+              <span>JavaScript</span><span>95%</span>
+            </div>
+            <div class="skill-track"><span></span></div>
+          </div>
+          <div class="skill-item" data-level="92">
+            <div class="skill-row">
+              <span>Canvas / SVG</span><span>92%</span>
+            </div>
+            <div class="skill-track"><span></span></div>
+          </div>
+          <div class="skill-item" data-level="90">
+            <div class="skill-row">
+              <span>Accessibility</span><span>90%</span>
+            </div>
+            <div class="skill-track"><span></span></div>
+          </div>
+          <div class="skill-item" data-level="87">
+            <div class="skill-row">
+              <span>React / TypeScript</span><span>87%</span>
+            </div>
+            <div class="skill-track"><span></span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="panel reveal">
+        <div class="section-head">
+          <p class="kicker">Get in touch</p>
+          <h2>Let’s build something memorable.</h2>
+        </div>
+        <form class="contact" onsubmit="event.preventDefault(); alert('Thanks for reaching out!')">
+          <label for="name">Name</label>
+          <input id="name" name="name" placeholder="Your name" />
+          <label for="email">Email</label>
+          <input id="email" type="email" name="email" placeholder="you@example.com" />
+          <label for="message">Project idea</label>
+          <textarea id="message" name="message" rows="4" placeholder="Tell me what you want to build"></textarea>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2026 Aria Vale</p>
+      <div class="socials">
+        <a href="#" aria-label="GitHub profile">GitHub</a>
+        <a href="#" aria-label="LinkedIn profile">LinkedIn</a>
+        <a href="#" aria-label="Behance profile">Behance</a>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
